@@ -1,0 +1,142 @@
+/* ======== CARD PRINCIPAL DO POKÉMON ======== */
+.pokemon-card {
+  max-width: 500px;                /* Limita a largura para manter o card compacto */
+  margin: 2rem auto;               /* Centraliza o card na tela */
+  padding: 2rem;                   /* Espaçamento interno do card */
+  
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Gradiente de fundo moderno */
+  border-radius: 20px;             /* Bordas arredondadas para um visual mais suave */
+  
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* Sombra para dar profundidade */
+  color: white;                    /* Cor padrão do texto */
+}
+
+/* ======== CABEÇALHO: NOME + ID ======== */
+.pokemon-header {
+  display: flex;                   /* Deixa nome e ID lado a lado */
+  justify-content: space-between;  /* Cada parte em um extremo do card */
+  align-items: center;             /* Alinha verticalmente no centro */
+  margin-bottom: 1.5rem;           /* Espaçamento para separar da imagem */
+}
+
+.pokemon-nome {
+  font-size: 2rem;                 /* Destaque para o nome */
+  text-transform: capitalize;      /* Primeira letra maiúscula automaticamente */
+  margin: 0;                       /* Remove espaçamento padrão do h1/h2 */
+  color: #fff;
+}
+
+.pokemon-id {
+  font-size: 1.2rem;
+  opacity: 0.8;                    /* ID menos chamativo */
+  background: rgba(255, 255, 255, 0.2); /* Fundo levemente translúcido */
+  padding: 0.3rem 0.8rem;
+  border-radius: 10px;             /* Bordinha arredondada */
+}
+
+/* ======== CONTAINER DA IMAGEM ======== */
+.pokemon-imagem-container {
+  text-align: center;              /* Mantém a imagem centralizada */
+  margin-bottom: 1.5rem;
+  
+  background: rgba(255, 255, 255, 0.1); /* Fundo suave para destacar a imagem */
+  border-radius: 15px;
+  padding: 1rem;
+}
+
+.pokemon-imagem {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;             /* Garante que a imagem nunca distorce */
+}
+
+/* ======== ÁREA PRINCIPAL DE INFORMAÇÕES ======== */
+.pokemon-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;                     /* Espaçamento entre cada seção */
+}
+
+.info-section {
+  background: rgba(255, 255, 255, 0.1); /* Mesmo estilo translúcido do card */
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.info-section h3 {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;       /* Deixa títulos bem evidentes */
+  letter-spacing: 1px;             /* Pequeno espaçamento para estilo */
+}
+
+/* ======== TIPO DO POKÉMON ======== */
+.tipos-container {
+  display: flex;
+  flex-wrap: wrap;                 /* Caso tenha mais tipos, não quebra layout */
+  gap: 0.5rem;
+}
+
+.tipo-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+/* ======== STATS DO POKÉMON ======== */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Duas colunas automáticas */
+  gap: 0.5rem;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem;
+  
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+}
+
+.stat-name {
+  text-transform: capitalize;
+  opacity: 0.9;
+}
+
+.stat-value {
+  font-weight: bold;
+}
+
+/* ======== HABILIDADES ======== */
+.habilidades-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.habilidade-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+  
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ======== PESO E ALTURA ======== */
+.peso-altura {
+  display: flex;
+  gap: 1rem;                      /* Espaço entre peso e altura */
+}
+
+.peso-altura p {
+  margin: 0;
+  font-size: 1rem;
+}
